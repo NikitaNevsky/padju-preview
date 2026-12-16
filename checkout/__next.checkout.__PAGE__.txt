@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[9341,["914","static/chunks/914-076f9d3705aa86d7.js","677","static/chunks/677-b5337eb120d1d1a6.js","374","static/chunks/374-fdd808a766263719.js","341","static/chunks/341-beaa52a5da4ab911.js","279","static/chunks/app/checkout/page-43013a8c2ffe4e3c.js"],"Breadcrumbs"]
+3:I[9549,["914","static/chunks/914-076f9d3705aa86d7.js","677","static/chunks/677-b5337eb120d1d1a6.js","374","static/chunks/374-fdd808a766263719.js","341","static/chunks/341-beaa52a5da4ab911.js","279","static/chunks/app/checkout/page-43013a8c2ffe4e3c.js"],"default"]
+4:I[9277,[],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[9277,[],"ViewportBoundary"]
+a:I[9277,[],"MetadataBoundary"]
+b:I[2424,[],"IconMark"]
+d:I[9232,[],""]
+e:I[8822,[],""]
+8:X
+10:X
+10:C
+0:{"buildId":"y941-fxaO6IKTFSorrs9s","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"flex flex-col","children":[["$","$L2",null,{"items":[{"label":"Главная","href":"/"},{"label":"Оформление заказа"}]}],["$","div",null,{"className":"h-0.5 w-full bg-hairline","children":["$","div",null,{"className":"h-full w-1/3 bg-ink"}]}],["$","div",null,{"className":"mx-5 mt-6 border border-hairline p-4 text-sm md:mx-16","children":"Демонстрационная версия. Создание заказа и оплата доступны в серверной версии PADJU."}],["$","$L3",null,{}]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Оформление заказа — PADJU"}],["$","meta","1",{"name":"description","content":"Мягкая архитектура: держит форму без каркаса. Ноутбук 14\", шесть карманов, съёмный ремень. Пять цветов."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://padju.ru/"}],["$","meta","4",{"property":"og:title","content":"PADJU 01 — городская сумка"}],["$","meta","5",{"property":"og:description","content":"Мягкая архитектура: держит форму без каркаса. Ноутбук 14\", шесть карманов, съёмный ремень. Пять цветов."}],["$","meta","6",{"property":"og:url","content":"https://padju.ru/"}],["$","meta","7",{"property":"og:site_name","content":"PADJU"}],["$","meta","8",{"property":"og:locale","content":"ru_RU"}],["$","meta","9",{"property":"og:image","content":"https://padju.ru/padju-preview/images/padju/hero.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1672"}],["$","meta","11",{"property":"og:image:height","content":"941"}],["$","meta","12",{"property":"og:image:alt","content":"PADJU"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"PADJU 01 — городская сумка"}],["$","meta","16",{"name":"twitter:description","content":"Мягкая архитектура: держит форму без каркаса. Ноутбук 14\", шесть карманов, съёмный ремень. Пять цветов."}],["$","meta","17",{"name":"twitter:image","content":"https://padju.ru/padju-preview/images/padju/hero.jpg"}],["$","link","18",{"rel":"icon","href":"/padju-preview/favicon.ico?603d046c9a6fdfbb","type":"image/x-icon","sizes":"16x16"}],["$","$Lb","19",{}]]}]}]}],null]}],"isPartial":"$@c","staleTime":"$8","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Ld",null,{"parallelRouterKey":"children","template":["$","$Le",null,{}]}]]}],"isPartial":"$@f","staleTime":"$8","varyParams":"$10"}],"isUpgradeableISRFallback":false,"a":"$@11","rootVaryParams":null,"needsRuntimeRequest":"$@12"}
+6:null
+12:true
+8:300
+8:C
+11:0
+c:"$undefined"
+f:"$undefined"
+7:"$undefined"

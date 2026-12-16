@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /checkout
+
+Sitemap: https://padju.ru/sitemap.xml
